@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Home Security Provider Matching | SecureNest Connect</title>
+    <meta
+      name="description"
+      content="SecureNest Connect helps homeowners find independent local providers for cameras, alarms, monitoring, smart locks, video doorbells, and home security repairs."
+    />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/base.css?v=20260710-6" />
+    <link rel="stylesheet" href="css/bundle.css?v=20260710-7" />
+    <link rel="stylesheet" href="css/pages/home.css?v=20260710-2" />
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="topbar">
+        <div class="container topbar-inner">
+          <a
+            data-config-href="email"
+            href="mailto:support@securenestconnect.com"
+            ><i data-lucide="mail" class="icon"></i
+            ><span data-config="email">support@securenestconnect.com</span></a
+          >
+          <span class="topbar-offer"
+            ><i data-lucide="badge-check" class="icon"></i>Free homeowner
+            matching with independent local providers</span
+          >
+          <a data-config-href="phoneHref" href="tel:+18885724196"
+            ><i data-lucide="phone" class="icon"></i
+            ><strong data-config="phone">+1 (888) 572-4196</strong></a
+          >
+        </div>
+      </div>
+      <div class="navbar-shell">
+        <div class="container navbar">
+          <a
+            class="brand"
+            href="index.html"
+            aria-label="SecureNest Connect home"
+          >
+            <span class="brand-mark"
+              ><i data-lucide="shield-check" class="icon"></i
+            ></span>
+            <span class="brand-copy"
+              ><strong data-config="brandName">SecureNest Connect</strong
+              ><small>Home Security Matching</small></span
+            >
+          </a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" class="icon menu-icon-open"></i
+            ><i data-lucide="x" class="icon menu-icon-close"></i>
+          </button>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a class="is-active" href="index.html">Home</a>
+            <div class="nav-dropdown">
+              <button
+                class="nav-dropdown-toggle"
+                type="button"
+                aria-expanded="false"
+              >
+                Services <i data-lucide="chevron-down" class="icon"></i>
+              </button>
+              <div class="nav-dropdown-menu">
+                <a href="services.html"
+                  >All Services <i data-lucide="arrow-right" class="icon"></i
+                ></a>
+                <a href="services/security-camera-installation.html"
+                  >Security Camera Installation</a
+                >
+                <a href="services/alarm-system-setup.html"
+                  >Alarm System Setup</a
+                >
+                <a href="services/smart-locks.html">Smart Locks</a>
+                <a href="services/video-doorbell-installation.html"
+                  >Video Doorbells</a
+                >
+                <a href="services/monitoring-solutions.html"
+                  >Monitoring Solutions</a
+                >
+                <a href="services/access-control.html">Access Control</a>
+                <a href="services/emergency-security-repair.html"
+                  >Emergency Repair</a
+                >
+                <a href="services/smart-home-security.html"
+                  >Smart Home Security</a
+                >
+              </div>
+            </div>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Customer Service</a>
+            <a
+              class="btn btn-secondary header-cta"
+              data-config-href="phoneHref"
+              href="tel:+18885724196"
+              ><i data-lucide="phone-call" class="icon"></i
+              ><span data-config="phoneLabel">Call for a quote</span></a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="safedia-hero">
+        <div class="container safedia-hero-grid">
+          <div class="hero-copy hero-motion" style="--motion-delay: 0.3s">
+            <p class="hero-kicker">Home security help, matched locally</p>
+            <h1>
+              Protect your <em>home &amp; family</em> with the right local
+              provider.
+            </h1>
+            <ul class="hero-checks">
+              <li>
+                <i data-lucide="check" class="icon"></i>Camera, alarm, lock, and
+                monitoring requests
+              </li>
+              <li>
+                <i data-lucide="check" class="icon"></i>Independent providers
+                serving your area
+              </li>
+              <li>
+                <i data-lucide="check" class="icon"></i>You compare details and
+                choose who to hire
+              </li>
+            </ul>
+            <div
+              class="hero-mini-services hero-motion"
+              style="--motion-delay: 1.1s"
+              aria-label="Popular security categories"
+            >
+              <span><i data-lucide="cctv" class="icon"></i>Cameras</span>
+              <span><i data-lucide="siren" class="icon"></i>Alarms</span>
+              <span><i data-lucide="lock-keyhole" class="icon"></i>Access</span>
+            </div>
+          </div>
+
+          <aside class="hero-quote hero-motion" style="--motion-delay: 1.8s">
+            <div class="quote-heading">
+              <span>Start here for a</span>
+              <h2>FREE Match Request</h2>
+            </div>
+            <form class="form-grid" data-lead-form>
+              <div class="form-field full">
+                <label class="sr-only" for="home-name">Name</label>
+                <input
+                  id="home-name"
+                  name="name"
+                  placeholder="Name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="form-field full">
+                <label class="sr-only" for="home-phone">Phone number</label>
+                <input
+                  id="home-phone"
+                  name="phone"
+                  placeholder="Phone number"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+              <div class="form-field full">
+                <label class="sr-only" for="home-service">Service needed</label>
+                <select id="home-service" name="service" required>
+                  <option value="">Service needed</option>
+                  <option>Security camera installation</option>
+                  <option>Alarm system setup</option>
+                  <option>Smart locks or access control</option>
+                  <option>Video doorbell installation</option>
+                  <option>Monitoring or emergency repair</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label class="sr-only" for="home-zip">ZIP code</label>
+                <input
+                  id="home-zip"
+                  name="zip"
+                  placeholder="ZIP code"
+                  inputmode="numeric"
+                  autocomplete="postal-code"
+                  required
+                />
+              </div>
+              <button class="btn btn-primary form-field full" type="submit">
+                <i data-lucide="send" class="icon"></i>Get a FREE Match
+              </button>
+              <p class="mini-note form-field full">
+                No obligation. Availability and response times vary by location.
+              </p>
+            </form>
+            <div class="quote-phone">
+              <span>Prefer to speak with someone?</span>
+              <a
+                data-config-href="phoneHref"
+                href="tel:+18885724196"
+                data-config="phone"
+                >+1 (888) 572-4196</a
+              >
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="feature-bar" aria-label="Popular home security services">
+        <div class="container feature-grid" data-reveal>
+          <a href="services/security-camera-installation.html"
+            ><span><i data-lucide="cctv" class="icon"></i></span
+            ><strong>Security Cameras</strong></a
+          >
+          <a href="services/alarm-system-setup.html"
+            ><span><i data-lucide="siren" class="icon"></i></span
+            ><strong>Alarm Systems</strong></a
+          >
+          <a href="services/video-doorbell-installation.html"
+            ><span><i data-lucide="bell-ring" class="icon"></i></span
+            ><strong>Video Doorbells</strong></a
+          >
+          <a href="services/smart-locks.html"
+            ><span><i data-lucide="lock-keyhole" class="icon"></i></span
+            ><strong>Smart Locks</strong></a
+          >
+          <a href="services/monitoring-solutions.html"
+            ><span><i data-lucide="radio-tower" class="icon"></i></span
+            ><strong>Monitoring</strong></a
+          >
+        </div>
+      </section>
+
+      <section class="security-overview section">
+        <div class="container overview-grid">
+          <div class="overview-media" data-reveal="left">
+            <img
+              src="img/home/provider-network.webp"
+              alt="Home security professional reviewing a service request outside a house"
+            />
+            <div class="media-badge">
+              <strong>8</strong><span>service categories</span>
+            </div>
+          </div>
+          <div class="overview-copy" data-reveal="right">
+            <p class="script-kicker">A simpler first step</p>
+            <h2>One stop for your home security request.</h2>
+            <p>
+              Home security work can involve camera installers, alarm
+              specialists, locksmiths, low-voltage technicians, and monitoring
+              providers. SecureNest Connect organizes the request and helps
+              homeowners connect with independent local businesses that may be
+              able to help.
+            </p>
+            <ul class="reference-checks">
+              <li>
+                <i data-lucide="circle-check" class="icon"></i>Describe the
+                property and current equipment
+              </li>
+              <li>
+                <i data-lucide="circle-check" class="icon"></i>Select the right
+                security service category
+              </li>
+              <li>
+                <i data-lucide="circle-check" class="icon"></i>Receive contact
+                from available local providers
+              </li>
+              <li>
+                <i data-lucide="circle-check" class="icon"></i>Verify
+                credentials and choose independently
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="container consultation-row" data-reveal="fade">
+          <h2>Start with a <em>home security consultation request</em></h2>
+          <a class="btn btn-primary" href="contact.html"
+            >Talk to a coordinator <i data-lucide="arrow-right" class="icon"></i
+          ></a>
+        </div>
+      </section>
+
+      <section class="services-showcase section">
+        <div class="container showcase-heading" data-reveal>
+          <div>
+            <p class="script-kicker">Complete request coverage</p>
+            <h2>High-quality home security service categories.</h2>
+          </div>
+          <div class="carousel-controls" aria-label="Service carousel controls">
+            <button
+              type="button"
+              data-carousel-prev="servicesCarousel"
+              aria-label="Previous services"
+            >
+              <i data-lucide="arrow-left" class="icon"></i>
+            </button>
+            <button
+              type="button"
+              data-carousel-next="servicesCarousel"
+              aria-label="Next services"
+            >
+              <i data-lucide="arrow-right" class="icon"></i>
+            </button>
+          </div>
+        </div>
+        <div
+          class="carousel-viewport container-wide"
+          data-carousel="servicesCarousel"
+          data-autoplay="5000"
+          data-reveal
+        >
+          <div class="service-carousel-track" data-carousel-track>
+            <article class="reference-service-card">
+              <img
+                src="img/services/security-camera-installation.webp"
+                alt="Outdoor security camera installation"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="cctv" class="icon"></i
+                ></span>
+                <h3>Security Cameras</h3>
+                <p>
+                  Indoor, outdoor, wired, and wireless camera installation
+                  requests.
+                </p>
+                <a href="services/security-camera-installation.html"
+                  >Know more</a
+                >
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/alarm-system-setup.webp"
+                alt="Residential alarm system setup"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="siren" class="icon"></i
+                ></span>
+                <h3>Alarm Systems</h3>
+                <p>
+                  Panels, sensors, sirens, motion detection, testing, and
+                  troubleshooting.
+                </p>
+                <a href="services/alarm-system-setup.html">Know more</a>
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/smart-locks.webp"
+                alt="Smart lock installed on a front door"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="lock-keyhole" class="icon"></i
+                ></span>
+                <h3>Smart Locks</h3>
+                <p>
+                  Keypad locks, retrofit deadbolts, access setup, and entry
+                  planning.
+                </p>
+                <a href="services/smart-locks.html">Know more</a>
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/video-doorbell.webp"
+                alt="Video doorbell beside a home entrance"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="bell-ring" class="icon"></i
+                ></span>
+                <h3>Video Doorbells</h3>
+                <p>
+                  Wired or battery doorbells, chimes, positioning, and app
+                  setup.
+                </p>
+                <a href="services/video-doorbell-installation.html"
+                  >Know more</a
+                >
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/monitoring.webp"
+                alt="Home security monitoring equipment"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="radio-tower" class="icon"></i
+                ></span>
+                <h3>Monitoring</h3>
+                <p>
+                  Monitoring options, alerts, connected equipment, and response
+                  planning.
+                </p>
+                <a href="services/monitoring-solutions.html">Know more</a>
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/access-control.webp"
+                alt="Residential access control keypad"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="key-round" class="icon"></i
+                ></span>
+                <h3>Access Control</h3>
+                <p>
+                  Keypads, gates, credentials, and managed residential entry
+                  points.
+                </p>
+                <a href="services/access-control.html">Know more</a>
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/emergency-repair.webp"
+                alt="Technician repairing home security equipment"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="wrench" class="icon"></i
+                ></span>
+                <h3>Emergency Repair</h3>
+                <p>
+                  Urgent help requests for failed cameras, alarms, locks, and
+                  sensors.
+                </p>
+                <a href="services/emergency-security-repair.html">Know more</a>
+              </div>
+            </article>
+            <article class="reference-service-card">
+              <img
+                src="img/services/smart-home-security.webp"
+                alt="Smart home security controls"
+              />
+              <div>
+                <span class="service-icon"
+                  ><i data-lucide="house-plug" class="icon"></i
+                ></span>
+                <h3>Smart Home Security</h3>
+                <p>
+                  Connected devices, automations, mobile access, and system
+                  integration.
+                </p>
+                <a href="services/smart-home-security.html">Know more</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="safety-story">
+        <div class="container story-inner" data-reveal>
+          <div>
+            <p class="script-kicker">Making the first step easier</p>
+            <h2>
+              Customized requests for the people and property you want to
+              protect.
+            </h2>
+          </div>
+          <a
+            class="story-action"
+            href="about.html"
+            aria-label="Learn how SecureNest Connect works"
+            ><i data-lucide="arrow-right" class="icon"></i
+          ></a>
+        </div>
+      </section>
+
+      <section class="why-choose">
+        <div class="container why-panel" data-reveal="fade">
+          <div>
+            <p class="script-kicker">Why homeowners use us</p>
+            <h2>A structured request without sales pressure.</h2>
+            <p>
+              We help homeowners clarify what they need before an independent
+              provider discusses products, availability, site conditions, or
+              pricing.
+            </p>
+            <ul class="reference-checks compact">
+              <li>
+                <i data-lucide="check" class="icon"></i>Free request intake
+              </li>
+              <li>
+                <i data-lucide="check" class="icon"></i>Residential security
+                focus
+              </li>
+              <li>
+                <i data-lucide="check" class="icon"></i>Independent local
+                providers
+              </li>
+              <li>
+                <i data-lucide="check" class="icon"></i>Homeowner-controlled
+                hiring decision
+              </li>
+            </ul>
+          </div>
+          <img
+            src="img/common/about-consultation.webp"
+            alt="Homeowners discussing a home security request with a consultant"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="request-app section">
+        <div class="container request-app-grid">
+          <div class="request-app-media" data-reveal="left">
+            <img
+              src="img/common/contact-entry.webp"
+              alt="Homeowner reviewing security options at the front entrance"
+              loading="lazy"
+            />
+          </div>
+          <div data-reveal="right">
+            <p class="script-kicker">Start from anywhere</p>
+            <h2>Use one request to explain what your home needs.</h2>
+            <p>
+              Share the property type, service category, urgency, and existing
+              equipment. This gives independent providers a clearer starting
+              point before they contact you.
+            </p>
+            <div class="request-actions">
+              <a class="btn btn-primary" href="contact.html"
+                ><i data-lucide="clipboard-list" class="icon"></i>Request a
+                match</a
+              >
+              <a
+                class="btn btn-blue"
+                data-config-href="phoneHref"
+                href="tel:+18885724196"
+                ><i data-lucide="phone" class="icon"></i>Call now</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="segment-band section">
+        <div class="container segment-heading" data-reveal>
+          <h2>Properties and needs we help route.</h2>
+          <p>
+            Home security requests differ by property layout, entry points,
+            occupancy, and the kind of protection a homeowner is planning.
+          </p>
+        </div>
+        <div class="container segment-grid" data-reveal>
+          <a href="services/security-camera-installation.html"
+            ><i data-lucide="house" class="icon"></i
+            ><strong>Single-family</strong></a
+          >
+          <a href="services/access-control.html"
+            ><i data-lucide="building-2" class="icon"></i
+            ><strong>Apartments</strong></a
+          >
+          <a href="services/smart-home-security.html"
+            ><i data-lucide="warehouse" class="icon"></i
+            ><strong>Garages</strong></a
+          >
+          <a href="services/video-doorbell-installation.html"
+            ><i data-lucide="door-open" class="icon"></i
+            ><strong>Entryways</strong></a
+          >
+          <a href="services/monitoring-solutions.html"
+            ><i data-lucide="shield" class="icon"></i
+            ><strong>Whole-home</strong></a
+          >
+        </div>
+      </section>
+
+      <section class="testimonial-section section">
+        <div class="container testimonial-heading" data-reveal>
+          <p class="script-kicker">A clearer homeowner journey</p>
+          <h2>What a good matching experience should feel like.</h2>
+        </div>
+        <div
+          class="container testimonial-carousel"
+          data-carousel="testimonialCarousel"
+          data-autoplay="6500"
+          data-reveal
+        >
+          <div class="testimonial-track" data-carousel-track>
+            <article class="testimonial-card">
+              <i data-lucide="quote" class="icon"></i>
+              <p>
+                “The intake made it easy to explain that we needed cameras at
+                two doors and the detached garage. The provider conversation
+                started with the right details.”
+              </p>
+              <strong>Camera planning request</strong>
+              <span>Residential homeowner</span>
+            </article>
+            <article class="testimonial-card">
+              <i data-lucide="quote" class="icon"></i>
+              <p>
+                “We were comparing a smart lock, doorbell, and alarm upgrade.
+                Having the request organized by service helped us ask better
+                questions.”
+              </p>
+              <strong>Connected security request</strong>
+              <span>Residential homeowner</span>
+            </article>
+            <article class="testimonial-card">
+              <i data-lucide="quote" class="icon"></i>
+              <p>
+                “Our existing alarm had stopped communicating. The form gave us
+                a simple way to describe the issue and request local
+                availability.”
+              </p>
+              <strong>Alarm repair request</strong>
+              <span>Residential homeowner</span>
+            </article>
+          </div>
+          <div
+            class="testimonial-dots"
+            data-carousel-dots
+            aria-label="Testimonial navigation"
+          ></div>
+        </div>
+      </section>
+
+      <section class="review-section section">
+        <div class="container review-grid">
+          <div data-reveal="left">
+            <p class="script-kicker">Choose with care</p>
+            <h2>We make the request easier. You make the hiring decision.</h2>
+            <h3>Putting homeowner verification first</h3>
+            <p>
+              Before work begins, ask the provider about licensing, insurance,
+              experience, warranties, equipment ownership, monitoring contracts,
+              cancellation terms, and a written estimate covering parts and
+              labor.
+            </p>
+            <a class="text-link" href="about.html"
+              >How our matching service works
+              <i data-lucide="arrow-right" class="icon"></i
+            ></a>
+          </div>
+          <div class="review-image" data-reveal="right">
+            <img
+              src="img/home/hero-home-security.webp"
+              alt="Secure modern home entrance with a camera and video doorbell"
+              loading="lazy"
+            />
+            <span
+              ><i data-lucide="shield-check" class="icon"></i>Verify every
+              provider before hiring</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="tips-section section">
+        <div class="container tips-heading" data-reveal>
+          <h2>Home security planning tips</h2>
+          <a href="services.html">View all services</a>
+        </div>
+        <div class="container tips-grid">
+          <article class="tip-card" data-reveal style="--reveal-delay: 0.05s">
+            <a
+              class="tip-image"
+              href="services/security-camera-installation.html"
+              ><img
+                src="img/services/security-camera-installation.webp"
+                alt="Security camera mounted outside a home"
+                loading="lazy" /><span
+                ><i data-lucide="link" class="icon"></i></span
+            ></a>
+            <p>Camera planning</p>
+            <h3>
+              <a href="services/security-camera-installation.html"
+                >Start with entrances, blind spots, lighting, and reliable
+                connectivity.</a
+              >
+            </h3>
+            <a
+              class="text-link"
+              href="services/security-camera-installation.html"
+              >Read more</a
+            >
+          </article>
+          <article class="tip-card" data-reveal style="--reveal-delay: 0.12s">
+            <a class="tip-image" href="services/smart-locks.html"
+              ><img
+                src="img/services/smart-locks.webp"
+                alt="Smart lock on a residential front door"
+                loading="lazy" /><span
+                ><i data-lucide="link" class="icon"></i></span
+            ></a>
+            <p>Access planning</p>
+            <h3>
+              <a href="services/smart-locks.html"
+                >Think through family access, guest codes, backup entry, and
+                battery alerts.</a
+              >
+            </h3>
+            <a class="text-link" href="services/smart-locks.html">Read more</a>
+          </article>
+          <aside class="tip-list" data-reveal style="--reveal-delay: 0.18s">
+            <a href="services/alarm-system-setup.html"
+              ><strong
+                >Ask how sensors, sirens, and the panel will be tested.</strong
+              ><span>Alarm systems</span></a
+            >
+            <a href="services/monitoring-solutions.html"
+              ><strong
+                >Review monitoring terms before selecting a response
+                plan.</strong
+              ><span>Monitoring</span></a
+            >
+            <a href="services/emergency-security-repair.html"
+              ><strong
+                >Document failed devices and warning messages before a repair
+                visit.</strong
+              ><span>Security repair</span></a
+            >
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark"
+              ><i data-lucide="shield-check" class="icon"></i
+            ></span>
+            <span class="brand-copy"
+              ><strong data-config="brandName">SecureNest Connect</strong
+              ><small>Home Security Matching</small></span
+            >
+          </a>
+          <p class="footer-about" data-config="footerText">
+            SecureNest Connect is a free homeowner resource that helps match
+            security requests with independent local providers.
+          </p>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="services/security-camera-installation.html"
+                >Security Cameras</a
+              >
+            </li>
+            <li>
+              <a href="services/alarm-system-setup.html">Alarm Systems</a>
+            </li>
+            <li><a href="services/smart-locks.html">Smart Locks</a></li>
+            <li>
+              <a href="services/video-doorbell-installation.html"
+                >Video Doorbells</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-list">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <ul class="footer-list">
+            <li>
+              <a
+                data-config-href="phoneHref"
+                href="tel:+18885724196"
+                data-config="phone"
+                >+1 (888) 572-4196</a
+              >
+            </li>
+            <li>
+              <a
+                data-config-href="email"
+                href="mailto:support@securenestconnect.com"
+                data-config="email"
+                >support@securenestconnect.com</a
+              >
+            </li>
+            <li>
+              <a
+                data-config-href="website"
+                href="https://securenestconnect.com"
+                data-config="domain"
+                >securenestconnect.com</a
+              >
+            </li>
+            <li>
+              <span data-company-line
+                >SecureNest Connect · 1209 Orange Street, Wilmington, DE 19801 ·
+                SNC-24871</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-disclaimer">
+        Disclaimer: This site is a free service to assist homeowners in
+        connecting with local service providers. All contractors/providers are
+        independent and this site does not warrant or guarantee any work
+        performed. It is the responsibility of the homeowner to verify that the
+        hired contractor furnishes the necessary license and insurance required
+        for the work being performed. All persons depicted in a photo or video
+        are actors or models and not contractors listed on this site.
+      </div>
+      <div class="container footer-bottom">
+        <span data-config="copyright"
+          >© 2026 SecureNest Connect. All rights reserved.</span
+        >
+        <span
+          ><a href="terms.html">Terms</a> ·
+          <a href="cookie.html">Cookie Policy</a></span
+        >
+      </div>
+    </footer>
+
+    <a class="floating-cta" data-config-href="phoneHref" href="tel:+18885724196"
+      ><i data-lucide="phone-call" class="icon"></i><span>Call</span></a
+    >
+
+    <div
+      class="modal"
+      id="successModal"
+      aria-hidden="true"
+      inert
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="successTitle"
+    >
+      <div class="modal-dialog">
+        <div class="modal-body">
+          <span class="modal-icon"
+            ><i data-lucide="check" class="icon"></i
+          ></span>
+          <h2 id="successTitle">Your request has been received.</h2>
+          <p>
+            Thank you for contacting
+            <span data-config="brandName">SecureNest Connect</span>. A
+            coordinator will review your details and may use
+            <span data-config="email">support@securenestconnect.com</span> if
+            follow-up is needed.
+          </p>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-primary" type="button" data-modal-close>
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      defer
+      src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"
+    ></script>
+    <script defer src="js/config.js?v=20260710-2"></script>
+    <script defer src="js/main.js?v=20260710-5"></script>
+  </body>
+</html>
