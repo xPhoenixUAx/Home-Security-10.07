@@ -1,4 +1,4 @@
-.safedia-hero {
+.home-hero {
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -6,24 +6,31 @@
   background: var(--navy);
 }
 
-.safedia-hero::before {
+.home-hero::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: url("../../img/home/hero-home-security.webp") 58% center / cover no-repeat;
+  background: url("../../img/home/hero-home-security.webp") 58% center / cover
+    no-repeat;
   transform: scale(1.02);
 }
 
-.safedia-hero::after {
+.home-hero::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, rgba(8, 40, 91, 0.98) 0%, rgba(8, 40, 91, 0.93) 43%, rgba(8, 40, 91, 0.7) 72%, rgba(8, 40, 91, 0.76) 100%);
+  background: linear-gradient(
+    90deg,
+    rgba(8, 40, 91, 0.98) 0%,
+    rgba(8, 40, 91, 0.93) 43%,
+    rgba(8, 40, 91, 0.7) 72%,
+    rgba(8, 40, 91, 0.76) 100%
+  );
 }
 
-.safedia-hero-grid {
+.home-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(340px, 390px);
   gap: 54px;
@@ -33,17 +40,14 @@
 }
 
 .hero-motion {
-  animation: hero-rise 1.25s cubic-bezier(.2, .7, .2, 1) both;
-  animation-delay: var(--motion-delay, 0s);
+  animation: hero-rise 0.72s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 @keyframes hero-rise {
   from {
-    opacity: 0;
     transform: translateY(22px);
   }
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
@@ -62,14 +66,14 @@
   font-weight: 700;
 }
 
-.safedia-hero h1 {
+.home-hero h1 {
   max-width: 680px;
   color: var(--white);
   font-size: clamp(42px, 4.2vw, 62px);
   line-height: 1.08;
 }
 
-.safedia-hero h1 em,
+.home-hero h1 em,
 .consultation-row h2 em {
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 700;
@@ -226,7 +230,9 @@
   width: 54px;
   height: 54px;
   color: var(--blue);
-  transition: color 0.3s ease, transform 0.3s ease;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .feature-grid .icon {
@@ -380,7 +386,10 @@
   border: 1px solid #cbd7e6;
   color: var(--navy);
   background: transparent;
-  transition: color 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .carousel-controls button:hover {
@@ -411,14 +420,18 @@
   overflow: hidden;
   background: var(--white);
   box-shadow: 0 8px 24px rgba(8, 40, 91, 0.09);
-  transition: box-shadow 0.35s ease, transform 0.35s ease;
+  transition:
+    box-shadow 0.35s ease,
+    transform 0.35s ease;
 }
 
 .reference-service-card > img {
   width: 100%;
   height: 156px;
   object-fit: cover;
-  transition: transform 0.6s ease, opacity 0.6s ease;
+  transition:
+    transform 0.6s ease,
+    opacity 0.6s ease;
 }
 
 .reference-service-card > div {
@@ -451,7 +464,9 @@
   color: var(--blue);
   background: var(--white);
   box-sizing: content-box;
-  transition: color 0.3s ease, transform 0.3s ease;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .service-icon .icon {
@@ -531,7 +546,8 @@
 }
 
 .safety-story::before {
-  background: url("../../img/home/hero-home-security.webp") center 52% / cover no-repeat;
+  background: url("../../img/home/hero-home-security.webp") center 52% / cover
+    no-repeat;
 }
 
 .safety-story::after {
@@ -566,7 +582,9 @@
   border-radius: 50%;
   color: var(--white);
   background: var(--red);
-  transition: transform 0.3s ease, background 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
 }
 
 .story-action::before {
@@ -704,7 +722,10 @@
   color: var(--white);
   background: rgba(2, 15, 39, 0.35);
   overflow: hidden;
-  transition: transform 0.5s ease, color 0.3s ease, border-color 0.3s ease;
+  transition:
+    transform 0.5s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .segment-grid a::before {
@@ -892,7 +913,9 @@
   width: 100%;
   height: 230px;
   object-fit: cover;
-  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
 }
 
 .tip-image span {
@@ -907,7 +930,9 @@
   background: var(--red);
   opacity: 0;
   transform: translate(-50%, -20%);
-  transition: opacity 0.4s ease, transform 0.4s ease;
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
 }
 
 .tip-card:hover .tip-image img {
@@ -993,12 +1018,12 @@
 }
 
 @media (max-width: 1100px) {
-  .safedia-hero-grid {
+  .home-hero-grid {
     grid-template-columns: minmax(0, 1fr) minmax(320px, 360px);
     gap: 32px;
   }
 
-  .safedia-hero h1 {
+  .home-hero h1 {
     font-size: 44px;
   }
 
@@ -1037,7 +1062,7 @@
 }
 
 @media (max-width: 900px) {
-  .safedia-hero-grid,
+  .home-hero-grid,
   .overview-grid,
   .why-panel,
   .request-app-grid,
@@ -1045,7 +1070,7 @@
     grid-template-columns: 1fr;
   }
 
-  .safedia-hero-grid {
+  .home-hero-grid {
     padding: 50px 0 64px;
   }
 
@@ -1091,15 +1116,15 @@
 }
 
 @media (max-width: 760px) {
-  .safedia-hero::before {
+  .home-hero::before {
     background-position: 70% center;
   }
 
-  .safedia-hero::after {
+  .home-hero::after {
     background: rgba(8, 40, 91, 0.93);
   }
 
-  .safedia-hero-grid {
+  .home-hero-grid {
     gap: 34px;
     padding: 42px 0 52px;
   }
@@ -1109,7 +1134,7 @@
     font-size: 17px;
   }
 
-  .safedia-hero h1 {
+  .home-hero h1 {
     font-size: 36px;
   }
 
@@ -1286,7 +1311,7 @@
 }
 
 @media (max-width: 420px) {
-  .safedia-hero h1 {
+  .home-hero h1 {
     font-size: 33px;
   }
 

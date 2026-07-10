@@ -10,5 +10,5 @@ window.siteConfig = {
   companyId: "SNC-24871",
   footerText:
     "SecureNest Connect is a free homeowner resource that helps match security requests with independent local providers. Provider availability, response times, licenses, insurance, and pricing vary by location and project scope.",
-  copyright: "© 2026 SecureNest Connect. All rights reserved."
+  copyright: "© 2026 SecureNest Connect. All rights reserved.",
 };
